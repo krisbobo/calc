@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin: 5px 0;
+}
+
+.main-calculator {
+  margin: 0 auto;
+  width: 400px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: 680px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid grey;
+}
