@@ -5,20 +5,69 @@
 
 h1 {
   text-align: center;
-  margin: 5px 0;
-}
-
-.main-calculator {
-  margin: 0 auto;
-  width: 400px;
+  margin: 2em 0;
 }
 
 .container {
+  padding: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #8E8E8E;
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
-  height: 680px;
-  padding: 5px;
-  border-radius: 5px;
-  border: 1px solid grey;
+  align-items: center;
+  gap: 8px;
+  width: 80%;
+  margin: 0 auto;
+  background: #EEEEEE;
+}
+
+  .display {
+    border: 1px solid #8E8E8E;
+    width: 260px;
+    height: 65px;
+    border-radius: 3px;
+    font-size: x-large;
+    font-weight: 900;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    padding: 1px 3px;
+  }
+
+  button {
+  width: 60px;
+  height: 60px;
+  margin: 5px 2px;
+  font-size: larger;
+  font-weight: 900;
+  background-color: #F9F9F9;
+  border: 1px solid #8E8E8E;
+  border-radius: 4px;
+}
+
+.first-row {
+  display: flex;
+}
+
+.first-row > #ac-btn {
+  flex: 1;
+}
+
+.operators {
+  background-color: #FAC80E;
+}
+
+.pressed:hover {
+  background-color: #F9F9F9;
+}
+
+span {
+  font-size: small;
+}
+
+@media only screen and (min-width: 720px) {
+  .container {
+    width: 30%;
+  }
 }
