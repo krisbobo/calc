@@ -26,12 +26,10 @@ h1 {
     width: 260px;
     height: 65px;
     border-radius: 3px;
+    text-align: right;
     font-size: x-large;
     font-weight: 900;
     margin-top: 4px;
-    display: flex;
-    align-items: center;
-    flex-direction: row-reverse;
     padding: 1px 3px;
   }
 
